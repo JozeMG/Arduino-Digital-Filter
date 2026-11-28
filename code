@@ -1,4 +1,5 @@
 //all code is writing in spanish, if you can read more about on english, go to readme.md on the repository
+//this code contains a lowpass and highpass filter which command using buttons
 // Pines
 
 const int pinEntrada = A1;      // Entrada analógica (ADC)
